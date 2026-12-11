@@ -8,3 +8,4 @@ niri
 noctalia
 noctalia-greeter
 plymouth
+radova-package-manager
